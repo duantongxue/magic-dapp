@@ -10,7 +10,7 @@ import {
 
 export const config = getDefaultConfig({
   appName: 'RainbowKit App',
-  projectId: 'YOUR_PROJECT_ID',
+  projectId: 'dd18d6b25a08998a88da2ec96f989bf6',
   chains: [
     mainnet,
     polygon,
